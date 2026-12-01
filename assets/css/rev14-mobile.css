@@ -1,0 +1,13 @@
+/* GEOX — melhoria responsiva, sem alteração de permissões */
+@media screen and (max-width: 900px){
+html,body{max-width:100%;margin:0}*,*::before,*::after{box-sizing:border-box}
+header{position:static;flex-wrap:wrap;gap:8px;padding:12px;min-width:0}.brand,.headright{min-width:0;max-width:100%;flex-wrap:wrap}.headright{width:100%;justify-content:flex-start}#identity{overflow-wrap:anywhere}
+.workspace-layout{display:grid;grid-template-columns:minmax(0,1fr)!important;width:100%}.workspace-content,.sidebar,#body,#gx06-root,.card{min-width:0;max-width:100%}.workspace-content{padding:12px!important}.sidebar{padding:10px!important;position:static!important;height:auto!important}
+#nav{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}#nav button{width:100%;text-align:left;white-space:normal;min-height:46px}#nav .side-children{padding-left:10px}
+button,.rowbtn,.gx06-mini{min-height:44px;touch-action:manipulation}input,select,textarea{font-size:16px!important;min-height:44px;max-width:100%;min-width:0}label{min-width:0!important;overflow-wrap:anywhere}
+.topline,.actions,.gx06-panel-head,.gx06-head,.gx06-filters,.gx06-inline-form{flex-wrap:wrap;gap:10px;min-width:0}.actions{width:100%}.actions input{flex:1 1 160px}.gx06-filters label,.gx06-inline-form label{flex:1 1 100%;width:100%}
+.formgrid,.gx06-form,.gx06-two,.ops-grid{grid-template-columns:minmax(0,1fr)!important}.formgrid>* ,.gx06-form>*{grid-column:auto!important;min-width:0}.gx06-form button{width:100%}
+.tablewrap,.gx06-table{max-width:100%;overflow-x:auto!important;-webkit-overflow-scrolling:touch}.gx06-table table{min-width:680px}.ops-panel,.gx06-panel,.gx06-metric,.ops-card{padding:14px;min-width:0;overflow-wrap:anywhere}
+dialog{width:calc(100% - 20px)!important;max-width:560px!important;max-height:90dvh;overflow:auto;padding:14px}.auth{width:calc(100% - 24px);max-width:480px;margin:16px auto}.gx13-hero{padding:18px}.gx13-quick button{min-height:58px;white-space:normal}.gx13-quick>div{grid-template-columns:repeat(2,minmax(0,1fr))}.gx06-metrics,.ops-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}.gx06-metric strong,.ops-card strong{font-size:22px}
+}
+@media screen and (max-width:380px){.gx13-quick>div,.gx06-metrics,.ops-cards{grid-template-columns:minmax(0,1fr)!important}}
