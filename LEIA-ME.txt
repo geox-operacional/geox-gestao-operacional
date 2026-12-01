@@ -1,0 +1,8 @@
+GEOX REV14 — ETAPA MOBILE (14.3 antecipada)
+Base: REV13. Não altera JavaScript, SQL ou permissões.
+1. Faça backup do index.html atual.
+2. Envie assets/css/rev14-mobile.css ao mesmo caminho no GitHub.
+3. Substitua index.html na raiz (ou acrescente somente o link CSS antes de </head> se seu HTML já tiver outras mudanças).
+4. Commit, aguarde GitHub Pages e teste no celular: login, menu, formulários, tabelas com rolagem lateral, logout.
+5. Para reverter, restaure index.html anterior.
+ATENÇÃO: não conceda acessos novos de campo até concluir e testar as permissões no banco. Esta etapa é apenas visual. Não testada no site autenticado.
