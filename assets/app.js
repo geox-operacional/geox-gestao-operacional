@@ -1,4 +1,4 @@
-import { setupAlmox, showAlmox, hideAlmox } from './rev07-almoxarifado.js?v=11';
+import { setupAlmox, showAlmox, hideAlmox } from './rev07-almoxarifado.js?v=144';
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/+esm';
 const db=createClient('https://upwapfyuktbwgmdvdmau.supabase.co','sb_publishable_4USmzl5vztN2bUZg2AHtNg_8IuO0HXx');
 const $=s=>document.querySelector(s);const clean=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
