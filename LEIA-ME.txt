@@ -1,1 +1,4 @@
-REV14.7A - filtro de materiais. Base REV14.6. Substitua index.html e os dois arquivos em assets. Sem SQL. Teste origem, troca de obra, entrada e consumo. Permissoes no banco nao alteradas.
+REV14.7B — piloto incremental sobre REV14.7A.
+Backup e teste em homologacao. Execute REV14.7B.sql; publique index.html e os dois JS em assets.
+No perfil de teste: operador, legado, somente almoxarifado = sim. Em Permissoes por obra, revogue cada acesso indesejado e conceda Pau da Lima. Repita para outras obras autorizadas. Sem acesso revoga o vinculo; somente visualizar nao permite movimentar pelo RPC existente.
+Teste com conta separada: estoque, relatorios, tentativa de movimentacao em obra nao autorizada e revogacao. Nao use em producao antes de auditar todos os RPCs e politicas atuais. Historico de transferencias pode mostrar a contraparte; catalogo geral continua compartilhado. Nenhum saldo alterado pela migracao.
